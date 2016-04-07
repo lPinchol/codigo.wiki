@@ -1,3 +1,3 @@
 | Method| Description|
 | --------|---------|
-| Init | Initialize system   |
+| Init() | Initialize system   |
