@@ -30,7 +30,7 @@
 > **Calendar**
 >> [Calendar Link][5]
 
-![TP](/Resources/PreviewTrello.png)
+![TP](/lPinchol/codigo/Resources/PreviewTrello.png)
 
 ### Version
 
