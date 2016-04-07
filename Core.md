@@ -1,3 +1,3 @@
-| Method | Description |
---------------------------
-| Int | skdksandlasndasjdnlasjkdnasdnlasndasn|
+| Method| Description|
+| --------|---------|
+| Init | Initialize system   |
