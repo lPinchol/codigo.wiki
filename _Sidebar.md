@@ -1,4 +1,4 @@
-_Comming logo_
+![Logo][1]
 
 CODIGOS Document
 ===============
@@ -9,3 +9,5 @@ CODIGOS Document
 ###[[API Reference]]
 
 - [[Core]]
+
+[1]: https://github.com/lPinchol/codigo/blob/master/Resources/2D/Logo/Logo.png "Logo"
